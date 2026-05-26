@@ -1,0 +1,6 @@
+@DopamineReset.Api_HostAddress = http://localhost:5210
+
+GET {{DopamineReset.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

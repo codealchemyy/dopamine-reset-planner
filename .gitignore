@@ -1,0 +1,14 @@
+# .NET build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# macOS files
+.DS_Store
+
+# Environment variables
+.env
+.env.*
